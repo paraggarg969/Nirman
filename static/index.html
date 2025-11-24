@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nirmaan AI - Communication Skills Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎤 Nirmaan AI Communication Skills Analyzer</h1>
+            <p class="subtitle">Analyze and score your self-introduction transcript</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Enter Your Transcript</h2>
+                <div class="input-options">
+                    <button id="pasteBtn" class="btn-secondary">📋 Paste Sample Text</button>
+                    <label for="fileInput" class="btn-secondary">📁 Upload Text File</label>
+                    <input type="file" id="fileInput" accept=".txt" style="display: none;">
+                </div>
+                <textarea 
+                    id="transcriptInput" 
+                    placeholder="Paste your transcript here or upload a text file..."
+                    rows="10"
+                ></textarea>
+                <div class="button-group">
+                    <button id="scoreBtn" class="btn-primary">✨ Score Transcript</button>
+                    <button id="clearBtn" class="btn-secondary">🗑️ Clear</button>
+                </div>
+            </div>
+
+            <div id="loadingSection" class="loading-section" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing your transcript...</p>
+            </div>
+
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="overall-score-card">
+                    <h2>Overall Score</h2>
+                    <div class="score-circle">
+                        <span id="overallScore">0</span>
+                        <span class="score-max">/ 100</span>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Words:</span>
+                            <span id="wordCount">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Sentences:</span>
+                            <span id="sentenceCount">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="criteria-section">
+                    <h2>Detailed Criteria Scores</h2>
+                    <div id="criteriaList"></div>
+                </div>
+            </div>
+
+            <div id="errorSection" class="error-section" style="display: none;">
+                <p id="errorMessage"></p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built for Nirmaan AI Communication Program</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
